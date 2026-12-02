@@ -3,6 +3,7 @@
 An Excel workbook that helps a small retail shop track daily sales, spot
 low stock early, and see which products sell best.
 
+> Note: Built as a freelance project for a local supermarket owner. Client data has been removed and replaced with simulated data.
 >  (about 1,000 sales lines
 > over 14 days, 34 products).  real business data is included.
 
